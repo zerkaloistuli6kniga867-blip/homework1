@@ -86,7 +86,7 @@ const calc = () => {
         let result = 10 / 0;
         console.log(result);
     } catch (err) {
-        console.log("Ошибка: " + err.message);
+        console.log("Ошибgка: " + err.message);
     }
 };
 
